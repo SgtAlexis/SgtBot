@@ -1,4 +1,4 @@
-_**Last Updated**: October 29, 2025_
+_**Last Updated**: March 23, 2026_
 
 # Introduction
 
@@ -181,6 +181,10 @@ default ones. To only receive messages from events you are interested in, you sh
 
 Extra tip: If the missing game is a _Steam_ game, you can add it to the _Steam_ wishlist of a registered player, and
 then wait for _Sgt. Bot_ to process event messages later.
+
+## I cannot find a _Discord_ quest from a message sent by _Sgt. Bot_
+
+Some _Discord_ quests are not available to everyone, so you may not be eligible for this one.
 
 # Credits
 
