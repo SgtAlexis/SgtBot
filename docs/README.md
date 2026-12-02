@@ -195,7 +195,7 @@ default ones. To only receive messages from events you are interested in, you sh
 - You may still not find your game at this point. _Sgt. Bot_ only know about games from past events and _Steam_
   owned/wanted ones from registered players. In that case, please reach us on the
   [#game-requests](https://discord.com/channels/1279769520885469239/1321856933480894554) channel of our
-  [support server](https://discord.gg/gFUm33Mh9d).
+  [_Discord_ Support Server](https://discord.gg/gFUm33Mh9d).
 
 Extra tip: If the missing game is a _Steam_ game, you can add it to the _Steam_ wishlist of a registered player, and
 then wait for _Sgt. Bot_ to process event messages later.
@@ -212,6 +212,6 @@ Some _Discord_ quests are not available to everyone, so you may not be eligible 
 
 ## Links
 
-- _[Terms of Service](TERMS.md)_
-- _[Privacy Policy](PRIVACY.md)_
-- _[Discord Support server](https://discord.gg/gFUm33Mh9d)_
+- [_Terms of Service_](TERMS.md)
+- [_Privacy Policy_](PRIVACY.md)
+- [_Discord_ Support Server](https://discord.gg/gFUm33Mh9d)

@@ -112,6 +112,6 @@ Continued use of the Application after updated Terms take effect constitutes acc
 For questions, concerns or requests regarding these Terms or the Application, you may contact its owner through:
 
 - Email: `sgt.alexis@gmail.com`
-- _Discord_ Support Server: https://discord.gg/gFUm33Mh9d
+- _Discord_ Support Server: [https://discord.gg/gFUm33Mh9d](https://discord.gg/gFUm33Mh9d)
 
 Other ways of support may be provided but are not guaranteed.
