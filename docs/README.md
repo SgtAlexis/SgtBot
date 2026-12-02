@@ -7,9 +7,9 @@ _**Last Updated**: December 2, 2026_
 _Sgt. Bot_ is a _Discord_ application that periodically sends event messages about video games.
 
 For example, it can inform you:
-- About free promotions for games on multiple platforms (_Steam_, _PlayStation_, _Epic Games_, _GOG_, _Amazon Luna_)
+- About free promotions for games on multiple platforms (_Steam_, _Epic Games_, _GOG_, _Amazon Luna_)
 - When a game from your wishlist reaches a historic low price on _Steam_
-- When any of your games got some add-ons or achievements added/removed on _Steam_
+- When any of your games got some add-ons or achievements/trophies added/removed (_Steam_, _PlayStation_)
 - When a new drops campaign on _Twitch_ or a new quest on _Discord_ is available
 
 …and more!
