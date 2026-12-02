@@ -52,8 +52,8 @@ Here is a list of all available events that can be enabled/disabled per subscrib
 | `SteamGamesAddOns`                   | Send messages about games having added or removed add-ons on _Steam_.                                          | Yes                | Only _Steam_ games owned and wanted by registered players |
 | `SteamGamesAchievements`             | Send messages about games having added or removed achievements on _Steam_.                                     | Yes                | Only _Steam_ games owned and wanted by registered players |
 | `SteamPlayersGamesCompletions`       | Send messages about players having completed games by earning all their achievements on _Steam_.               | Yes                | Only _Steam_ games owned by registered players            |
-| `PlayStationGamesTrophies`           | Send messages about games or groups having added or removed trophies on _PlayStation_.                         | Yes                | Only _PlayStation__ games owned by registered players     |
-| `PlayStationPlayersGamesCompletions` | Send messages about players having completed games or groups by earning all their trophies on _PlayStation_.   | Yes                | Only _PlayStation__ games owned by registered players     |
+| `PlayStationGamesTrophies`           | Send messages about games or groups having added or removed trophies on _PlayStation_.                         | Yes                | Only _PlayStation_ games owned by registered players     |
+| `PlayStationPlayersGamesCompletions` | Send messages about players having completed games or groups by earning all their trophies on _PlayStation_.   | Yes                | Only _PlayStation_ games owned by registered players     |
 | `EpicGamesGamesFreePromotions`       | Send messages about games being temporary free to keep forever on _Epic Games_.                                | Yes                | Any                                                       |
 | `GogGamesFreePromotions`             | Send messages about games being temporary free to keep forever on _GOG_.                                       | Yes                | Any                                                       |
 | `AmazonLunaGamesFreePromotions`      | Send messages about games being temporary free to keep forever on _Amazon Luna_.                               | No                 | Any                                                       |
@@ -215,4 +215,4 @@ Some _Discord_ quests are not available to everyone, so you may not be eligible 
 
 - _[Terms of Service](TERMS.md)_
 - _[Privacy Policy](PRIVACY.md)_
-- _[_Discord_ Support server](https://discord.gg/gFUm33Mh9d)_
+- _[Discord Support server](https://discord.gg/gFUm33Mh9d)_
