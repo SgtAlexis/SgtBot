@@ -85,8 +85,8 @@ Some events are based on players such as `SteamPlayersGamesCompletions`, or on t
 _Steam_ events require players to have their _Steam_ identifier registered.
 
 Information about how to get a _Steam_ identifier for a player can be found
-[here](https://help.steampowered.com/faqs/view/2816-BE67-5B69-0FEC). Note that you can also register a player using its
-_Steam_ profile slug.
+[here](https://help.steampowered.com/faqs/view/2816-BE67-5B69-0FEC). You can also register a player using its _Steam_
+profile slug.
 
 Note that for _Sgt. Bot_ to access players games, this may require the player _Steam_ privacy to be stated as public,
 see [here](https://help.steampowered.com/faqs/view/588C-C67D-0251-C276).
@@ -96,8 +96,7 @@ see [here](https://help.steampowered.com/faqs/view/588C-C67D-0251-C276).
 _PlayStation_ events require players to have their _PlayStation_ identifier registered.
 
 Information about how to get a _PlayStation_ identifier for a player can be found
-[here](https://reddit.com/r/remoteplay/s/vyiUewbheB). Note that you can also register a player using its _PlayStation_
-username.
+[here](https://reddit.com/r/remoteplay/s/vyiUewbheB). You can also register a player using its _PlayStation_ username.
 
 Note that for _Sgt. Bot_ to access players games, this may require the player _PlayStation_ privacy to be stated as
 public, see [here](https://playstation.com/support/account/privacy-settings).
