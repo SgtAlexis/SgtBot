@@ -1,47 +1,117 @@
-_**Last Updated**: January 2, 2025_
-
 # Terms of Service
+
+_**Last Updated**: December 2, 2026_
 
 ## Usage Agreement
 
-By inviting the _Discord_ application `Sgt. Bot#6912` (unique _Discord_ user identifier `1123539193503694898`, hereby
-referred to as "application") to a _Discord_ server ("server"), or by using its features, you agree to the below listed
-_Terms of Service_ ("terms") and _[Privacy Policy](PRIVACY.md)_ ("policy").
+By inviting the _Discord_ application `Sgt. Bot#6912` (unique _Discord_ application identifier `1123539193503694898`,
+the "Application") to a _Discord_ server, or by using any of its features, you agree to these _Terms of Service_
+("Terms") and the associated _[Privacy Policy](PRIVACY.md)_ ("Policy").
 
-You may invite the application to a server you have sufficient permissions for and use its sets of features on any
-server you share with it. This privilege can be revoked and the application be removed from the server at any time,
-should you violate these terms and/or policy, the _[Terms of Service](https://discord.com/terms)_ and/or
-_[Privacy Policy](https://discord.com/privacy)_ of _[Discord Inc.](https://discord.com)_, or their
-_[Community Guidelines](https://discord.com/guidelines)_.
+You may invite the Application to any server for which you have sufficient permissions and use its available features in
+accordance with these Terms.
 
-Through inviting the application, you agree to share data as described in the application's policy. The intended use of
-this data is described in the said policy.
+The Application is provided free of charge. No payment, subscription or purchase is required to access its features.
+
+By using the Application, you acknowledge that certain information may be processed as described in the Policy.
 
 ## Intended Age
 
-Individuals of minimal age required to use _Discord_, as described in their _Terms of Service_ may use the application
-and its features. Certain features are only available within text channels marked as "age-gated" (also known as "NSFW")
-and may only be used by individuals of mature age. Granting access to these features for individuals underage of
-maturity will result in a removal of the application from any server associated with the individual granting access to
-these features for people under the age of maturity.
+Users must meet the minimum age requirements applicable to their use of _Discord_, as described in _Discord_'s Terms of
+Service, including any additional age requirements imposed by the laws of their country.
 
-## Affiliation
+## Prohibited Usage
 
-The application is not affiliated with, supported or made by _Discord Inc_. Any direct connection to _Discord_ or any of
-its trademark objects is purely coincidental. We do not claim to have the copyright ownership of _Discord_'s assets,
-trademarks or other intellectual property.
+You agree not to use the Application to:
+- Violate applicable laws, _Discord_'s Terms of Service or _Discord_'s Community Guidelines.
+- Harass, threaten, abuse or otherwise harm other users.
+- Interfere with, disrupt or attempt to compromise the Application's operation or infrastructure.
+- Exploit vulnerabilities or attempt to gain unauthorized access to the Application, its infrastructure or associated
+  services.
+- Circumvent usage restrictions or intentionally abuse its commands and features.
+- Use the Application in any manner that could harm its owner, other users or third-party services.
+
+The Application owner reserves the right to restrict access when these rules are violated.
+
+## External Services
+
+The Application may interact with third-party services and APIs, including but not limited to:
+- _[IGDB](https://igdb.com)_, a video game database operated by _Twitch_.
+- _[IsThereAnyDeal](https://isthereanydeal.com)_, a video game price comparison service.
+
+These services provide information and functionality used by certain features of the Application.
+
+The Application is independently operated and is not affiliated with, endorsed by, sponsored by or officially associated
+with these services.
+
+The availability, accuracy and continued operation of third-party services are outside the Application owner's control.
+Their respective terms of service and privacy policy may also apply when using features that rely on them.
+
+## Availability
+
+The Application is provided free of charge and on an "as is" and "as available" basis.
+
+The Application owner does not guarantee uninterrupted availability, error-free operation, or the continued availability
+of any particular feature.
+
+The Application owner reserves the right to modify, suspend or discontinue the Application or any of its features at any
+time.
+
+## Intellectual Property and Closed-Source Software
+
+The Application, including its original source code, architecture, design, original functionality and associated
+materials, is proprietary software owned by its owner.
+
+The Application is not open-source software. Its source code is not publicly distributed or licensed for modification,
+redistribution or commercial exploitation.
+
+Using the Application does not grant users any ownership rights or license to its source code or underlying
+implementation.
+
+Users may not, without prior authorization, copy, redistribute, modify or commercially exploit the Application's
+proprietary materials, except where permitted by applicable law.
+
+All third-party software, libraries, services and intellectual property remain subject to their respective licenses and
+terms.
 
 ## Liability
 
-The owner of the application has faith in users' honesty and that the application may only be used for its intended
-purpose and not in malicious ways against others or _Discord Inc_.
+To the extent permitted by applicable law, the Application is provided without guarantees regarding its availability,
+reliability, accuracy or suitability for a particular purpose.
 
-We reserve the right to update these terms and policy at our own discretion, giving a one-week period to opt out of the
-changed terms and policy. You may opt out of these terms and policy by removing the application from any server you have
-permission for and not using its features.
+The Application owner shall not be responsible for service interruptions, data inaccuracies, failures or changes caused
+by _Discord_ or other third-party services.
+
+Nothing in these Terms excludes or limits liability where such exclusion or limitation is prohibited by applicable law.
+
+## Suspension and Termination
+
+The Application owner reserves the right to restrict, suspend or terminate access to the Application, in whole or in
+part, when necessary, including in cases of violations of these Terms, misuse, security concerns or circumstances beyond
+the owner's control.
+
+Users may stop using the Application at any time by removing it from their servers and discontinuing their use of its
+features.
+
+The handling and deletion of information following termination are described in the Policy.
+
+## Changes to These Terms
+
+The Application owner reserves the right to update these Terms and the associated Policy when necessary.
+
+Updated versions will be published at their respective locations, accompanied by a revised last-updated date.
+
+Where changes materially affect users, reasonable notice will be provided whenever practicable.
+
+Users who disagree with updated Terms may stop using the Application and remove it from any servers under their control.
+
+Continued use of the Application after updated Terms take effect constitutes acceptance where legally valid.
 
 ## Contact
 
-People may get in contact through e-mail at `sgt.alexis@gmail.com`, or through the
-application _[support server](https://discord.gg/gFUm33Mh9d)_. Other ways of support may be provided but are not
-guaranteed.
+For questions, concerns or requests regarding these Terms or the Application, you may contact its owner through:
+
+- Email: `sgt.alexis@gmail.com`
+- _Discord_ Support Server: https://discord.gg/gFUm33Mh9d
+
+Other ways of support may be provided but are not guaranteed.
