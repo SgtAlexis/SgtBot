@@ -105,20 +105,20 @@ public, see [here](https://playstation.com/support/account/privacy-settings).
 
 When you invite _Sgt. Bot_, it creates those commands on your server:
 
-| Name                     | Description                                                | Parameters                                                             | Scope   | Default Permission |
-|--------------------------|------------------------------------------------------------|------------------------------------------------------------------------|---------|--------------------|
-| `/channels`              | Display subscribed channels.                               |                                                                        | Server  | Member             |
-| `/channel-subscribe`     | Subscribe the current channel.                             |                                                                        | Channel | Administrator      |
-| `/channel-unsubscribe`   | Unsubscribe the current channel.                           |                                                                        | Channel | Administrator      |
-| `/channel-events`        | Display enabled or disabled events in the current channel. |                                                                        | Channel | Member             |
-| `/channel-event-enable`  | Enable an event (or all events) in the current channel.    | `event`                                                                | Channel | Administrator      |
-| `/channel-event-disable` | Disable an event (or all events) in the current channel.   | `event`                                                                | Channel | Administrator      |
-| `/channel-games`         | Display included or excluded games in the current channel. |                                                                        | Channel | Member             |
-| `/channel-game-include`  | Include a game (or all games) in the current channel.      | `game`                                                                 | Channel | Administrator      |
-| `/channel-game-exclude`  | Exclude a game (or all games) in the current channel.      | `game`                                                                 | Channel | Administrator      |
-| `/players`               | Display registered players.                                |                                                                        | Server  | Member             |
-| `/player-register`       | Register a player.                                         | `player`, (`steam-id-or-profile-slug`, `play-station-id-or-user-name`) | Server  | Administrator      |
-| `/player-unregister`     | Unregister a player.                                       | `player`                                                               | Server  | Administrator      |
+| Name                     | Description                                                | Parameters                                                               | Scope   | Default Permission |
+|--------------------------|------------------------------------------------------------|--------------------------------------------------------------------------|---------|--------------------|
+| `/channels`              | Display subscribed channels.                               |                                                                          | Server  | Member             |
+| `/channel-subscribe`     | Subscribe the current channel.                             |                                                                          | Channel | Administrator      |
+| `/channel-unsubscribe`   | Unsubscribe the current channel.                           |                                                                          | Channel | Administrator      |
+| `/channel-events`        | Display enabled or disabled events in the current channel. |                                                                          | Channel | Member             |
+| `/channel-event-enable`  | Enable an event (or all events) in the current channel.    | `event`                                                                  | Channel | Administrator      |
+| `/channel-event-disable` | Disable an event (or all events) in the current channel.   | `event`                                                                  | Channel | Administrator      |
+| `/channel-games`         | Display included or excluded games in the current channel. |                                                                          | Channel | Member             |
+| `/channel-game-include`  | Include a game (or all games) in the current channel.      | `game`                                                                   | Channel | Administrator      |
+| `/channel-game-exclude`  | Exclude a game (or all games) in the current channel.      | `game`                                                                   | Channel | Administrator      |
+| `/players`               | Display registered players.                                |                                                                          | Server  | Member             |
+| `/player-register`       | Register a player.                                         | `player`, (`steam-id-or-profile-slug`), (`play-station-id-or-user-name`) | Server  | Administrator      |
+| `/player-unregister`     | Unregister a player.                                       | `player`                                                                 | Server  | Administrator      |
 
 ## Examples
 
